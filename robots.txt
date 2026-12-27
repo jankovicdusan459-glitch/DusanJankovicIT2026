@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jankovicdusan459-glitch.github.io/DusanJankovicIT2026/sitemap.xml
